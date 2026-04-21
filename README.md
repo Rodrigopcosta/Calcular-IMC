@@ -1,9 +1,5 @@
 # Calculadora de IMC
 
-> **Acesse o projeto online:** [https://imcacul.vercel.app/](https://imcacul.vercel.app/)
-
-Calculadora de IMC moderna e de alta performance, desenvolvida com o ecossistema de ponta do Next.js 16 e React 19.2. O projeto oferece uma experiência totalmente responsiva, garantindo acessibilidade e fluidez tanto em dispositivos móveis quanto em desktops.
-
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)](https://nextjs.org/blog/next-16)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/docs/v4-beta)
@@ -11,14 +7,18 @@ Calculadora de IMC moderna e de alta performance, desenvolvida com o ecossistema
 [![PostCSS](https://img.shields.io/badge/PostCSS-8-DD3A0A?style=for-the-badge&logo=postcss)](https://postcss.org/)
 [![Lucide Icons](https://img.shields.io/badge/Lucide_Icons-Latest-f75c7e?style=for-the-badge&logo=lucide)](https://lucide.dev/)
 
+
+> **Acesse o projeto online:** [https://imcacul.vercel.app/](https://imcacul.vercel.app/)
+
 ## 📱 Preview do Projeto
 
 ### Desktop
-![Desktop](./public/screenshots/desktop-preview.png)
+![Desktop](./public/screenshots/desktop.png)
 
 ### Mobile
-![Mobile](./public/screenshots/mobile-preview.png)
+![Mobile](./public/screenshots/mobile.png)
 
+Calculadora de IMC moderna e de alta performance, desenvolvida com o ecossistema de ponta do Next.js 16 e React 19.2. O projeto oferece uma experiência totalmente responsiva, garantindo acessibilidade e fluidez tanto em dispositivos móveis quanto em desktops.
 
 ## 📋 Sobre o Projeto
 
@@ -108,11 +108,6 @@ O projeto utiliza design tokens do Tailwind CSS definidos no arquivo `globals.cs
 
 Este projeto está sob a [Licença MIT](./LICENSE). Sinta-se livre para usar e modificar conforme necessário.
 
-## Autor
-
-- Rodrigo Costa
-- Linkdin: (https://www.linkedin.com/in/rodrigopc-developer/)
-
 ## 🤝 Contribuições
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
@@ -120,3 +115,11 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar
 ## ⚠️ Aviso Importante
 
 Esta calculadora fornece apenas uma estimativa geral. O IMC não considera fatores como massa muscular, densidade óssea, idade e sexo. Consulte sempre um profissional de saúde para uma avaliação completa.
+
+## 👨‍💻 Autor
+
+**Rodrigo Costa**
+
+- 💼 LinkedIn: https://www.linkedin.com/in/rodrigopc-developer/
+- 💻 GitHub: https://github.com/Rodrigopcosta
+- 🌐 Portfólio: https://rodrigopcosta.github.io/
